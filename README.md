@@ -6,7 +6,7 @@
 Works out of the box with no downloads, understands Urdu word order for negation, and can be trained on your own data.
 
 [![CI](https://github.com/HashirDS/jazbaat/actions/workflows/ci.yml/badge.svg)](https://github.com/HashirDS/jazbaat/actions/workflows/ci.yml)
-![Python](https://img.shields.io/badge/python-3.9%2B-blue)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
 </div>

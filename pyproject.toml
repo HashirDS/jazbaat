@@ -7,7 +7,7 @@ name = "jazbaat"
 version = "0.1.0"
 description = "Sentiment analysis for Urdu and Roman Urdu, with negation handling and a trainable model."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "Asher Mehfooz" }]
 keywords = ["urdu", "roman-urdu", "sentiment-analysis", "nlp", "pakistan", "low-resource"]
