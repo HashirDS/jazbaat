@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jazbaat"
+version = "0.1.0"
+description = "Sentiment analysis for Urdu and Roman Urdu, with negation handling and a trainable model."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Asher Mehfooz" }]
+keywords = ["urdu", "roman-urdu", "sentiment-analysis", "nlp", "pakistan", "low-resource"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Natural Language :: Urdu",
+    "Topic :: Text Processing :: Linguistic",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.optional-dependencies]
+ml = ["scikit-learn>=1.2", "joblib>=1.2"]
+demo = ["gradio>=4"]
+dev = ["pytest>=7", "scikit-learn>=1.2", "joblib>=1.2"]
+
+[project.scripts]
+jazbaat = "jazbaat.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/HashirDS/jazbaat"
+Issues = "https://github.com/HashirDS/jazbaat/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "src"]
+addopts = "--doctest-modules"
